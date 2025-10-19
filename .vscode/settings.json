@@ -1,0 +1,9 @@
+{
+  "go.lintTool": "staticcheck",
+  "go.lintFlags": [],
+  "go.buildTags": "",
+  "go.lintOnSave": "package",
+  "cSpell.words": [
+    "Footsite"
+  ]
+}
